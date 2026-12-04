@@ -1,0 +1,8 @@
+{
+  "name": "AeroTimber CAD — Wooden Aircraft Structural Explorer",
+  "description": "Interactive 3D aerospace CAD inspection environment for traditional wooden aircraft internal structural construction, plywood-balsa-plywood laminates, parametric wing/fuselage/tail reconstruction, geometry validation, and 3D mesh export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
